@@ -1,0 +1,166 @@
+.wrapper {
+  min-height: 100vh;
+  background-image: url("/images/login.webp"); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 80px 15px; /* ✅ top-bottom space FIX */
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(8px);
+  z-index: 0;
+}
+
+.card {
+  position: relative;
+  z-index: 1;
+
+  width: 100%;
+  max-width: 420px;
+
+  background: #fff;
+  padding: 40px 30px; /* ✅ better spacing */
+  border-radius: 12px;
+
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.2);
+}
+
+.card h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-weight: 500;
+  color: #333;
+}
+
+/* INPUTS */
+.card input,
+.card select {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 15px;
+
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: #f5f7fa;
+
+  outline: none;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.card input:focus,
+.card select:focus {
+  border-color: #b88300;
+  background: #fff;
+}
+
+.phoneRow {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+/* select (code) */
+.phoneRow select {
+  flex: 1;              /* ✅ equal ratio control */
+  min-width: 90px;
+}
+
+/* input (number) */
+.phoneRow input {
+  flex: 2;              /* ✅ bada input */
+  margin-bottom: 0;
+}
+
+/* IMPORTANT: height same karna */
+.phoneRow select,
+.phoneRow input {
+  height: 48px;         /* ✅ equal height */
+  padding: 0 12px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: #f5f7fa;
+}
+
+/* PHONE ROW FIX */
+.phoneRow {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.phoneRow select {
+  width: 30%;
+}
+
+.phoneRow input {
+  width: 70%;
+  margin-bottom: 0;
+}
+
+/* CHECKBOX FIX */
+.checkbox {
+  display: flex;
+  align-items: center;   /* ✅ vertical center fix */
+  gap: 10px;
+  font-size: 13px;
+  margin-bottom: 20px;
+  color: #555;
+  line-height: 1.4;
+}
+
+/* checkbox size control */
+.checkbox input {
+  width: 16px;
+  height: 16px;
+  margin: 0; /* ❌ default margin hatao */
+  flex-shrink: 0; /* ✅ fix shifting */
+}
+
+/* text proper wrap */
+.checkbox span {
+  display: inline-block;
+}
+
+/* BUTTON */
+.card button {
+  width: 100%;
+  padding: 14px;
+
+  background: #a87400;
+  color: white;
+
+  border: none;
+  border-radius: 30px;
+
+  font-weight: bold;
+  letter-spacing: 1px;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.card button:hover {
+  background: #8c5f00;
+}
+
+
+/* BOTTOM TEXT */
+.card p {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.card a {
+  font-weight: 600;
+  color: #000;
+}

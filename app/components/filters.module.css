@@ -1,0 +1,81 @@
+.filterBar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  background: #ffffff;
+  padding: 12px;
+  border-radius: 10px;
+  align-items: center;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+/* React Select Fix */
+.select {
+  min-width: 165px;
+  flex: 1;
+}
+
+/* Fix react-select internal */
+.select :global(.react-select__control) {
+  min-height: 42px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  box-shadow: none;
+}
+
+.select :global(.react-select__control:hover) {
+  border-color: #999;
+}
+
+/* Checkbox */
+.checkbox {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+/* Buttons */
+.moreBtn {
+  background: #f1f1f1;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.moreBtn:hover {
+  background: #e4e4e4;
+}
+
+/* Search Button */
+.searchBtn {
+  background: #6c2bd9;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.searchBtn:hover {
+  background: #5a23b5;
+}
+
+/* Reset Button */
+.resetBtn {
+  background: #e5e5e5;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.resetBtn:hover {
+  background: #d6d6d6;
+}

@@ -1,0 +1,78 @@
+
+/* hero section css */
+.hero {
+  position: relative;
+  height: 90vh;
+  background: url("/images/hero-bg.jpg") no-repeat center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.heroContent {
+  position: relative;
+  text-align: center;
+  color: white;
+  max-width: 800px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  font-family: "Raleway", sans-serif;
+}
+
+.hero h1 span {
+  color: #d4a017;
+}
+
+.hero p {
+  margin-top: 10px;
+  font-family: "Montserrat", sans-serif;
+}
+
+/* Tabs */
+.tabs {
+  margin-top: 20px;
+}
+
+.tabs button {
+  padding: 10px 20px;
+  margin: 5px;
+  border: none;
+  background: white;
+  cursor: pointer;
+}
+
+.tabs .active {
+  background: #d4a017;
+  color: white;
+}
+
+/* Search */
+.searchBox {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.searchBox input,
+.searchBox select {
+  padding: 12px;
+  border-radius: 5px;
+  border: none;
+}
+
+.searchBox button {
+  padding: 12px 20px;
+  background: #d4a017;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
