@@ -177,14 +177,14 @@ Quick Links
 <ul>
  
 <li>
-<Link href="/">
+<Link href="/renters">
 Renters
 </Link>
 </li>
  
  
 <li>
-<Link href="/">
+<Link href="/owners">
 Owners
 </Link>
 </li>
@@ -198,7 +198,7 @@ Home
  
  
 <li>
-<Link href="/">
+<Link href="/properties">
 View Rentals
 </Link>
 </li>
