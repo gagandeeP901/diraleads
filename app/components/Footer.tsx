@@ -146,9 +146,7 @@ height={45}
 priority
 />
  
-</Link>
- 
- 
+</Link> 
 <p className="about">
  
 Connecting Jewish property owners
@@ -156,18 +154,10 @@ and renters worldwide - the hassle-free way.
  
 </p>
  
- 
- 
 </div>
  
- 
- 
- 
-{/* Quick Links */}
- 
- 
+{/* Quick Links */} 
 <div className="animate">
- 
  
 <h4>
 Quick Links
@@ -196,53 +186,34 @@ Home
 </Link>
 </li>
  
- 
 <li>
 <Link href="/properties">
 View Rentals
 </Link>
-</li>
+</li> 
  
- 
-</ul>
- 
+</ul> 
  
 </div>
  
- 
- 
- 
 {/* Services */}
- 
- 
 <div className="animate">
- 
- 
+
 <h4>
 Services
 </h4>
- 
- 
 <ul>
- 
- 
 <li>
 <Link href="/privacy-policy">
 Privacy Policy
 </Link>
-</li>
- 
- 
+</li> 
 <li>
 <Link href="/terms">
 T&C
 </Link>
 </li>
- 
- 
-</ul>
- 
- 
+</ul> 
 </div>
  
  
