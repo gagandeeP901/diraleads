@@ -93,7 +93,6 @@ export default function PropertiesPage() {
       
       {/* 🔥 FILTER SECTION */}
       <Filters />
-
       {/* HEADING */}
       <h1 className={styles.heading}>Latest Properties</h1>
 

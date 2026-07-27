@@ -227,14 +227,14 @@ Services
  
  
 <li>
-<Link href="/">
+<Link href="/privacy-policy">
 Privacy Policy
 </Link>
 </li>
  
  
 <li>
-<Link href="/">
+<Link href="/terms">
 T&C
 </Link>
 </li>
@@ -316,24 +316,18 @@ rentals@diraleads.com
 <div className="bottomLinks">
  
  
-<Link href="/">
+<Link href="/privacy-policy">
 Privacy Policy
 </Link>
  
  
-<Link href="/">
+<Link href="/terms">
 Terms & Conditions
 </Link>
  
- 
 </div>
- 
- 
 </div>
- 
- 
 </div>
- 
  
 </footer>
  
